@@ -1,0 +1,22 @@
+{
+  "files": {
+    "README.md": "560b8e29d34f3aa724ff6639c31a7ef7ad3dd42d392d3b802e66566f02da24c3",
+    "RELEASE_PINS.json": "fd5aae8cf93c5c41bfa486bffd6f2e30fbe186ab1520d85f6432f5ffc073ca1a",
+    "bundles/negative-control/NEGATIVE_CONTROL_RESULTS.json": "b427092c278f722fcb9cf1f63418b4cab4d5dee1d929fea28768fbad9c5bb97e",
+    "bundles/negative-control/PHASE7_REPORT.tampered.md": "22ae873c5f15e5b595e455dc791afc8b25066801813d0536dc60aadf7fa52ace",
+    "harnesses/01_preflight_posix_and_uid.py": "d9a979db4a15b1d03c0326bbdd3f242c6a42b5b7595d2338e1c726977bdf9e9c",
+    "harnesses/02_proxy_bounds_and_catalog_pins.py": "eb15e2980d3d5b3cbad0e5fbfa7ed6d7ada9a03b0495cd444a9d314f10d920f0",
+    "harnesses/03_concurrency_saturation_503.py": "ccbddf766eeec6c6764684d95e41b70368099f23cbd4493aa4c9c87793940b9c",
+    "harnesses/04_mcp_stdio_exit_taxonomy.py": "d5e45fb023b97429531f13ff27ac41da66da4c3a7478b76d8ef9c6bb41ab98c7",
+    "harnesses/05_runner_fail_closed_hint.py": "8cb1eda3efb48d8babc90f08123839df169065ea6b328b50d6968bdc1b519b1e",
+    "harnesses/06_coldroom_single_bit_tamper.py": "7be32d14fedd3d0d546ac7f4a81ba846ce59bd2d0d63d9646b4cbe1941585dc4",
+    "harnesses/07_coldroom_unlisted_and_wrong_key.py": "17d33298d20a37a3d169ad258395b962cf6ce99836cf2a6aad3cf9ccc145d9eb",
+    "harnesses/08_audit_summary_tamper_chain.py": "97ef2e3e3fa05e9579a29067a621df66dc06d71d300ed94759c42d55742dbb74",
+    "pins/SHA256SUMS.txt": "478bc3e9c327c06ac9ae813ca6942f2c81d349868913aa1ad849c20e23f068ab",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json": "b3daf377f99005a006480f27cc9a4f91346ef2f2174afb27e42b7efc34dc47cd",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json.sig": "17e56dc629ccef9bc475a695bcbdb3e0f3a39011fc99d599768ba83a1297c3b1",
+    "pins/release-authority-ed25519-2026.pub": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
+    "pins/release-authority-ed25519-2026.pub.sha256": "395253690400ba277ebaa6f0d3c0f42beaa3194b254a6d7e2e033dc993e76da0",
+    "verify_kit.py": "286acfcde0fc64320252ddf06843d00951c998e6b105b701aa255ecf1e0362d9"
+  }
+}

@@ -1,0 +1,4 @@
+d0b90173330443ca611a1008106516446d481ef12d1da14a95f5ec081165dba8  Supranon-v2.2-Linux-x86_64.zip
+61688838c48a8f0189c87ccfdaaa1063e0aee8c02dac53bbe1bd094c4e49020e  Supranon-v2.2-Win64.zip
+d5ea3b343234e8e7685154e2ec2fab1fe0fc2f17eb3fbb12b574919ee13a8494  Supranon-v2.2-ColdRoom-Verifier.zip
+8d5f5943f1b0b3800dd38aca041f57acd944670602db49162866c594315f81d1  Supranon-v2.2-GlassRoom-ResearchPack.zip

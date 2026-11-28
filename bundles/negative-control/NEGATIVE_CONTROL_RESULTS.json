@@ -1,0 +1,52 @@
+{
+  "bundle_type": "supranon.v2.2.negative_control.v1",
+  "release_authority_sha256": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
+  "signed_index_sha256": "b3daf377f99005a006480f27cc9a4f91346ef2f2174afb27e42b7efc34dc47cd",
+  "coldroom_verifier_sha256": "5feaa53db5ad4a1d51c0aeb2ec0eaf271798d7bc5adbec6114b630623102f6c0",
+  "controls": [
+    {
+      "name": "clean_baseline",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "verifier": {
+        "authority_sha256": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
+        "bytes": 3621241364,
+        "files": 10,
+        "isolated": true,
+        "passed": true,
+        "runtime_state_imports": 0,
+        "signed_index_sha256": "b3daf377f99005a006480f27cc9a4f91346ef2f2174afb27e42b7efc34dc47cd",
+        "site_disabled": true
+      }
+    },
+    {
+      "name": "single_bit_tamper_PHASE7_REPORT",
+      "expected_exit": 2,
+      "observed_exit": 2,
+      "original_sha256": "0ec0a2e6192c2aba49ef148a6143803aaa0ddfc72fcd60ce2f1702a02cae4c11",
+      "tampered_sha256": "22ae873c5f15e5b595e455dc791afc8b25066801813d0536dc60aadf7fa52ace",
+      "verifier": {
+        "passed": false,
+        "error": "RELEASE_MEMBER_DIGEST_DIFFERS"
+      }
+    },
+    {
+      "name": "unlisted_file_injection",
+      "expected_exit": 2,
+      "observed_exit": 2,
+      "verifier": {
+        "passed": false,
+        "error": "RELEASE_UNLISTED_MEMBER"
+      }
+    },
+    {
+      "name": "wrong_authority_pubkey_pin",
+      "expected_exit": 2,
+      "observed_exit": 2,
+      "verifier": {
+        "passed": false,
+        "error": "AUTHORITY_PIN_DIFFERS"
+      }
+    }
+  ]
+}
